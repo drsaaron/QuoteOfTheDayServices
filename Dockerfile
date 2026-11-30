@@ -1,4 +1,4 @@
-FROM drsaaron/blazarjavabase:1.74
+FROM drsaaron/blazarjavabase:1.75
 
 ENV ENVIRONMENT=prod
 
